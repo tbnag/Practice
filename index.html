@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catch the Star</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="game-card" aria-labelledby="game-title">
+        <div class="heading">
+          <p class="eyebrow">A tiny reflex challenge</p>
+          <h1 id="game-title">Catch the Star</h1>
+          <p class="intro">Click the runaway star before time runs out.</p>
+        </div>
+
+        <div class="scoreboard" aria-label="Game score">
+          <div class="stat"><span>Score</span><strong id="score">0</strong></div>
+          <div class="stat"><span>Time</span><strong><span id="time">20</span>s</strong></div>
+          <div class="stat"><span>Best</span><strong id="best">0</strong></div>
+        </div>
+
+        <div id="game-area" class="game-area" aria-label="Game area">
+          <div id="message" class="message">
+            <span class="message-icon">✦</span>
+            <h2>Ready to shine?</h2>
+            <p>Press start, then catch as many stars as you can.</p>
+            <button id="start-button" type="button">Start game</button>
+          </div>
+          <button id="star" class="star" type="button" aria-label="Catch star" hidden>★</button>
+        </div>
+
+        <p class="hint">Tip: each catch makes the star a little quicker.</p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
